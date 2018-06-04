@@ -3,3 +3,5 @@
 &creator or &owner - Displays owner info
 &releasethe[username]catchingbots - Releases the bots on [user]  
 &hellolaxbot - Says Hello!  
+&promote [product] - Promotes [product]
+&murder [user] - Murders [user]
