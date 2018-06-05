@@ -4,4 +4,5 @@
 &releasethe[username]catchingbots - Releases the bots on [user]  
 &hellolaxbot - Says Hello!  
 &promote [product] - Promotes [product]  
+&demote [product] - Demotes [product]  
 &murder [user] - Murders [user]  
